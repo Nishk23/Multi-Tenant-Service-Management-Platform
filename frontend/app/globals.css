@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #eef2f7;
+  color: #111827;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
