@@ -254,10 +254,6 @@ Expected health response:
 {"status":"ok"}
 ```
 
-## Screenshots
-
-Placeholder for dashboard, services, incidents, and audit logs screenshots.
-
 ## How This Modular Monolith Can Evolve Into Microservices
 
 The current module boundaries can later be split into independent services:
